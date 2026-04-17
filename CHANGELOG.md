@@ -1,5 +1,24 @@
 # Changelog
 
+## [5.2.0](https://github.com/shaka-project/shaka-player/compare/v5.1.0...v5.2.0) (2026-04-17)
+
+
+### Features
+
+* **MSF:** Add catalogPreprocessor config ([#9990](https://github.com/shaka-project/shaka-player/issues/9990)) ([ef83be2](https://github.com/shaka-project/shaka-player/commit/ef83be209f74ed7c6409604087ddec7d8a73f3f4))
+
+
+### Bug Fixes
+
+* Avoid uncaught TypeError when destroying player during DRM key status change ([#9992](https://github.com/shaka-project/shaka-player/issues/9992)) ([281b7c4](https://github.com/shaka-project/shaka-player/commit/281b7c4a024c5cc80697e6340b107aa571da32d4))
+* **demo:** Fix audio-only animated poster ([#9986](https://github.com/shaka-project/shaka-player/issues/9986)) ([d64ff80](https://github.com/shaka-project/shaka-player/commit/d64ff80eba1f6bbf14d1f96d0dccaf5d0b0dc1a5))
+* **MSF:** Fix namespace handling ([#9988](https://github.com/shaka-project/shaka-player/issues/9988)) ([ef2bd7f](https://github.com/shaka-project/shaka-player/commit/ef2bd7f547933a63d4dc1d8eedad6acb8a75c13f))
+
+
+### Performance Improvements
+
+* **UI:** Skip touch listeners when maxTouchPoints is 0 ([#9981](https://github.com/shaka-project/shaka-player/issues/9981)) ([d07037b](https://github.com/shaka-project/shaka-player/commit/d07037bb661481450d9a5a7028c7cbfc43f9a9ba))
+
 ## [5.1.0](https://github.com/shaka-project/shaka-player/compare/v5.0.0...v5.1.0) (2026-04-15)
 
 
